@@ -38,3 +38,7 @@ Useful options:
 
 - `skills/building-lean-software/`: the skill. The CLI installs only this folder.
 - `AGENTS.md` and `docs/agents/`: instructions for agents that work on this repository.
+
+## License
+
+[MIT](LICENSE)

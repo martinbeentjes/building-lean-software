@@ -1,6 +1,7 @@
 ---
 name: building-lean-software
 description: Lean engineering for the simplest correct design with the fewest moving parts, dependencies, and abstractions. Use when you design, plan, implement, or review code, or when you add a dependency.
+license: MIT
 ---
 
 # Building Lean Software
